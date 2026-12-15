@@ -75,45 +75,6 @@
       ]
     },
     {
-      "path": "models/experimental/closure_bandit.joblib",
-      "bytes": 84422,
-      "sha256": "79ec810e0e13f77e74dc557c268a971bb8c4dedbef2a18676e810cbdd819840e",
-      "gzip_bytes": 26375,
-      "parts": [
-        {
-          "file": "79ec810e0e13f77e.00.gzpart",
-          "bytes": 26375,
-          "sha256": "daa5c24eba8f375b5cf5aebb6bf452f6ec8c48a7f4b0139b60794d62fe28b637"
-        }
-      ]
-    },
-    {
-      "path": "models/experimental/closure_expert_weights.json",
-      "bytes": 1215,
-      "sha256": "b530e44a3f2751c1149b86a10545ec7bfe23ff69859993b2fc80ac7ea7e284b0",
-      "gzip_bytes": 512,
-      "parts": [
-        {
-          "file": "b530e44a3f2751c1.00.gzpart",
-          "bytes": 512,
-          "sha256": "044d7a3a56a0982de4b7b6dcdaaa32810d7eaecd102075e5cdb8576f876af1e1"
-        }
-      ]
-    },
-    {
-      "path": "models/experimental/closure_system_experts.joblib",
-      "bytes": 17028554,
-      "sha256": "1d86e736fb76cf4799289540593248614bb95a30194c317ae642ab51920bcbd7",
-      "gzip_bytes": 6564645,
-      "parts": [
-        {
-          "file": "1d86e736fb76cf47.00.gzpart",
-          "bytes": 6564645,
-          "sha256": "8e4b1a6aaafc9a6c2a47a9e37925247c3bec6eacede01da298f674a7fdbe6418"
-        }
-      ]
-    },
-    {
       "path": "models/experimental/sensor_isolation.joblib",
       "bytes": 1615813,
       "sha256": "6549866f639347cf6d0088e302e0ac1093dfd516ff6a14efd71dcf196a692292",
