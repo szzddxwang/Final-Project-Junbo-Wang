@@ -57,6 +57,6 @@ In Studio Pro, open App Explorer → App → Settings → Configurations. Edit D
 
 Keep the generated key on your computer. Under App → Security → Administrator, set your own MxAdmin password. Keep demo users disabled. Click Run locally, then View App. The local site normally opens at http://localhost:8080/.
 
-## Live website
+## Website
 
 [https://finalproject102-sandbox.mxapps.io/](https://finalproject102-sandbox.mxapps.io/)
