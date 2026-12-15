@@ -57,10 +57,6 @@ In Studio Pro, open App Explorer → App → Settings → Configurations. Edit D
 
 Keep the generated key on your computer. Under App → Security → Administrator, set your own MxAdmin password. Keep demo users disabled. Click Run locally, then View App. The local site normally opens at http://localhost:8080/.
 
-## Add content and use the website
+## Live website
 
-Sign in as MxAdmin. Open Admin → Review Queue. Under Catalog maintenance, click Add curated courses, books & practical projects. This fills the new local database with the public learning materials.
-
-Sign out and use Create an account to register a student account with a password of at least eight characters. Use the student account for diagnosis and saved work. To run a circuit, open Practice → Circuit Workbench, load an example, and click Compile & Run.
-
-After the first setup, start the Python backend and reopen Mendix with `setup\Open-Mendix.cmd` each time you use the local site. Keep your local database and encryption key to reopen saved work.
+[https://finalproject102-sandbox.mxapps.io/](https://finalproject102-sandbox.mxapps.io/)
